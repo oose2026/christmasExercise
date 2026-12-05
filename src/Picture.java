@@ -1,13 +1,17 @@
 /**
  * Hauptprogramm der Weihnachtsuebung.
  *
+ * Oh nein! Rudolph, das Rentier, hat versehentlich alle Buchstaben unseres
+ * Weihnachtsbildes durcheinandergewuerfelt. Uebrig ist nur noch Zeichensalat.
+ * Helft Rudolph, das Bild wieder zu rekonstruieren!
+ *
  * Die Matrix unten ist verschluesselt. Erst wenn alle drei Methoden aus
  * {@link Decryption} richtig implementiert sind und nacheinander angewendet
  * werden, erscheint das Lösungsbild.
  *
  * An dieser Klasse muss nichts veraendert werden.
  */
-public class ChristmasTree {
+public class Picture {
 
     public static void main(String[] args) {
         char[][] matrix = ENCRYPTED_MATRIX;

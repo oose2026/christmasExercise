@@ -1,5 +1,9 @@
 # 🎄 Weihnachtsübung: Entschlüssele das Bild
 
+Oh nein! Rudolph, das Rentier, hat versehentlich alle Buchstaben unseres
+Weihnachtsbildes durcheinandergewürfelt. Übrig ist nur noch Zeichensalat.
+Helft Rudolph, das Bild wieder zu rekonstruieren!
+
 In diesem Projekt arbeitet ihr **zu dritt** an einem gemeinsamen git-Repository.
 Im Programm steckt eine verschlüsselte Matrix aus Buchstaben. Jede Person schreibt
 **eine** Methode, die die Matrix ein Stück weit entschlüsselt. Erst wenn alle drei
@@ -9,7 +13,7 @@ Methoden richtig sind, erscheint das Lösungsbild.
 
 | Datei | Inhalt |
 |---|---|
-| `src/ChristmasTree.java` | Hauptprogramm mit der verschlüsselten Matrix. Ruft die drei Methoden nacheinander auf und gibt die Matrix nach jedem Schritt aus. **Hier müsst ihr nichts ändern.** |
+| `src/Picture.java` | Hauptprogramm mit der verschlüsselten Matrix. Ruft die drei Methoden nacheinander auf und gibt die Matrix nach jedem Schritt aus. **Hier müsst ihr nichts ändern.** |
 | `src/Decryption.java` | Die drei Methoden, die ihr implementiert. |
 
 ## Eure Aufgabe
@@ -41,11 +45,11 @@ So funktioniert jede Methode:
 
 ## Programm starten
 
-- **IntelliJ:** Projekt öffnen, `ChristmasTree.java` öffnen und `main` starten.
+- **IntelliJ:** Projekt öffnen, `Picture.java` öffnen und `main` starten.
 - **Konsole:**
   ```bash
   javac -d out src/*.java
-  java -cp out ChristmasTree
+  java -cp out Picture
   ```
 
 Das Programm gibt die Matrix viermal aus: verschlüsselt, nach Schritt 1, nach
