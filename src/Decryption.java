@@ -5,7 +5,7 @@
  *
  * So funktioniert jeder Schritt:
  * - Gehe mit einer geschachtelten for-Schleife ueber jedes Element der Matrix.
- * - Bestimme fuer jedes Element den passenden Buchstaben aus dem Wort:
+ * - Bestimme fuer jedes Element den passenden Buchstaben aus deinem Wort:
  *       char letter = word.charAt(column % word.length());
  *   (Spalte 0 nimmt den 1. Buchstaben, Spalte 1 den 2. usw. - ist das Wort
  *   zu Ende, faengt es wieder von vorne an.)
@@ -20,9 +20,9 @@ public class Decryption {
     // ---------------------------------------------------------------------
 
     /**
-     * Schritt 1: Addiere zu jedem Element den passenden Buchstaben des Wortes.
+     * Schritt 1: Addiere zu jedem Element den passenden Buchstaben deines Weihnachts-Entschlüsselungswortes.
      */
-    public static void applyGeschenk(char[][] matrix) {
+    public static void applyDecryptionWord1(char[][] matrix) {
         String word = "Geschenk";
 
         // TODO Person 1: hier implementieren
@@ -36,9 +36,9 @@ public class Decryption {
     // ---------------------------------------------------------------------
 
     /**
-     * Schritt 2: Subtrahiere von jedem Element den passenden Buchstaben des Wortes.
+     * Schritt 2: Subtrahiere von jedem Element den passenden Buchstaben deines Weihnachts-Entschlüsselungswortes.
      */
-    public static void applyRentier(char[][] matrix) {
+    public static void applyDecryptionWord2(char[][] matrix) {
         String word = "Rentier";
 
         // TODO Person 2: hier implementieren
@@ -53,9 +53,9 @@ public class Decryption {
 
     /**
      * Schritt 3: Ersetze jedes Element durch den Rest der Division (Modulo %)
-     * durch den passenden Buchstaben des Wortes.
+     * durch den passenden Buchstaben deines Weihnachts-Entschlüsselungswortes.
      */
-    public static void applySchnee(char[][] matrix) {
+    public static void applyDecryptionWord3(char[][] matrix) {
         String word = "Schnee";
 
         // TODO Person 3: hier implementieren

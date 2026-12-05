@@ -3,7 +3,7 @@
  *
  * Die Matrix unten ist verschluesselt. Erst wenn alle drei Methoden aus
  * {@link Decryption} richtig implementiert sind und nacheinander angewendet
- * werden, erscheint ein Weihnachtsbaum.
+ * werden, erscheint das Lösungsbild.
  *
  * An dieser Klasse muss nichts veraendert werden.
  */
@@ -15,16 +15,16 @@ public class ChristmasTree {
         System.out.println("Verschluesselte Matrix:");
         visualize(matrix);
 
-        Decryption.applyGeschenk(matrix);
+        Decryption.applyDecryptionWord1(matrix);
         System.out.println("Nach Schritt 1 (Geschenk):");
         visualize(matrix);
 
-        Decryption.applyRentier(matrix);
+        Decryption.applyDecryptionWord2(matrix);
         System.out.println("Nach Schritt 2 (Rentier):");
         visualize(matrix);
 
-        Decryption.applySchnee(matrix);
-        System.out.println("Nach Schritt 3 (Schnee) - Frohe Weihnachten!");
+        Decryption.applyDecryptionWord3(matrix);
+        System.out.println("Nach Schritt 3 (Schnee):");
         visualize(matrix);
     }
 
